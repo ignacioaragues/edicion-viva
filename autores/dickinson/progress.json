@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 457,
-    "publishedVerses": 6239,
+    "publishedPoems": 472,
+    "publishedVerses": 6447,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -461,6 +461,21 @@
       "J447",
       "J448",
       "J449",
+      "J450",
+      "J451",
+      "J452",
+      "J453",
+      "J454",
+      "J455",
+      "J456",
+      "J457",
+      "J458",
+      "J459",
+      "J460",
+      "J461",
+      "J462",
+      "J463",
+      "J464",
       "J465",
       "J501",
       "J640",
@@ -470,18 +485,18 @@
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J449",
-    "nextJohnsonId": "J450",
+    "completedSequentialThrough": "J465",
+    "nextJohnsonId": "J466",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-11-29",
-      "result": "12 nuevos, 170 versos; Johnson y Preest; estrofas y variantes pendientes.",
-      "newVersesThisRun": 170
+      "result": "15 nuevos, 208 versos; Johnson y Preest; estrofas y variantes pendientes.",
+      "newVersesThisRun": 208
     },
-    "lastConsecutiveJohnsonId": "J449",
-    "lastPublishedBlock": "J435–J448 (omite J441, J444)"
+    "lastConsecutiveJohnsonId": "J465",
+    "lastPublishedBlock": "J450–J464"
   },
-  "lastCompletedMilestone": "J449",
-  "nextAction": "Continuar desde J450.",
+  "lastCompletedMilestone": "J465",
+  "nextAction": "Continuar desde J466.",
   "updatedOn": "2026-11-29"
 }
