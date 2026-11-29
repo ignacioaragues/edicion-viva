@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 495,
-    "publishedVerses": 6758,
+    "publishedPoems": 507,
+    "publishedVerses": 6992,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -500,6 +500,18 @@
       "J486",
       "J487",
       "J488",
+      "J489",
+      "J490",
+      "J491",
+      "J492",
+      "J493",
+      "J494",
+      "J495",
+      "J496",
+      "J497",
+      "J498",
+      "J499",
+      "J500",
       "J501",
       "J640",
       "J709",
@@ -508,18 +520,18 @@
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J488",
-    "nextJohnsonId": "J489",
+    "completedSequentialThrough": "J501",
+    "nextJohnsonId": "J502",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-11-29",
-      "result": "50 poemas nuevos, 689 versos bilingües, texto de Johnson pp. 209–235 (extracción PDF), Franklin y apuntes breves atribuidos a David Preest. J472–J473 conserva la disposición de Johnson 1960; variantes y estrofas pendientes de cotejo facsimilar; J438 v4 lectura pendiente.",
-      "newVersesThisRun": 689
+      "result": "12 poemas nuevos, 234 versos; PDF Johnson, Preest; ambas versiones J494; estrofas y variantes pendientes.",
+      "newVersesThisRun": 234
     },
-    "lastConsecutiveJohnsonId": "J488",
-    "lastPublishedBlock": "J435–J488 (omite J441, J444, J449, J465)"
+    "lastConsecutiveJohnsonId": "J501",
+    "lastPublishedBlock": "J489–J500"
   },
-  "lastCompletedMilestone": "J488",
-  "nextAction": "Continuar desde J489.",
+  "lastCompletedMilestone": "J501",
+  "nextAction": "Continuar desde J502.",
   "updatedOn": "2026-11-29"
 }
