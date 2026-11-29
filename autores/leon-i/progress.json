@@ -2363,11 +2363,30 @@
       "lexical_coverage": "11 selected contextual forms",
       "morphology_complete": false,
       "source_collation_complete": false
+    },
+    {
+      "group": "epistolae",
+      "number": 12,
+      "section": "Ad episcopos Africanos provinciae Mauritaniae Caesariensis",
+      "sender": "León",
+      "recipient": "Obispos de Mauritania Cesariense",
+      "date": "10 August, probably 446",
+      "direction": "outgoing",
+      "authenticity": "Leonine letter; full thirteen-chapter recension, alternative abridged recension pending comparison",
+      "paragraphs": 21,
+      "translation": "complete first-pass original Spanish of long recension",
+      "complete_work": true,
+      "reader_published": true,
+      "reader_path": "autores/leon-i/epistolae/epistola-xii/index.html",
+      "voice_notes": 5,
+      "lexical_coverage": "14 selected forms",
+      "morphology_complete": false,
+      "source_collation_complete": false
     }
   ],
-  "next": "Epistola XII, then XV; IX, XI, XIII published",
+  "next": "Epistola XV",
   "priority": "All requested exceptional first-pass translations through Sermo LXXXIV published; resume ordinary sequence at Sermo XII. Critical and morphology reviews remain pending.",
-  "last_edit": "2026-11-29: Epistolae IX, XI, XIII first pass",
+  "last_edit": "2026-11-29: Epistola XII long recension, chapters I–XIII",
   "do_not_confuse": "This is the historical Leo I corpus, not Corneille's Attila or the user's original play.",
   "in_progress_work": null,
   "priority_queue": [
