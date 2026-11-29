@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 589,
-    "publishedVerses": 8189,
+    "publishedPoems": 595,
+    "publishedVerses": 8295,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -595,6 +595,12 @@
       "J581",
       "J582",
       "J583",
+      "J584",
+      "J585",
+      "J586",
+      "J587",
+      "J588",
+      "J589",
       "J640",
       "J709",
       "J712",
@@ -602,18 +608,18 @@
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J583",
-    "nextJohnsonId": "J584",
+    "completedSequentialThrough": "J589",
+    "nextJohnsonId": "J590",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-11-30",
-      "result": "5 poemas nuevos, 71 versos; cotejo facsimilar pendiente.",
-      "newVersesThisRun": 71
+      "result": "50 poemas nuevos, 721 versos; Johnson pp. 263–289; Franklin comprobado con Preest, comentario breve y notas. J589 v11 corrección be heard explícita. Cotejo facsimilar pendiente.",
+      "newVersesThisRun": 721
     },
-    "lastConsecutiveJohnsonId": "J583",
-    "lastPublishedBlock": "J579–J583"
+    "lastConsecutiveJohnsonId": "J589",
+    "lastPublishedBlock": "J540–J589"
   },
-  "lastCompletedMilestone": "J583",
-  "nextAction": "Continuar desde J584.",
+  "lastCompletedMilestone": "J589",
+  "nextAction": "Continuar desde J590.",
   "updatedOn": "2026-11-30"
 }
