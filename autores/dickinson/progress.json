@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 507,
-    "publishedVerses": 6992,
+    "publishedPoems": 516,
+    "publishedVerses": 7161,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -513,6 +513,15 @@
       "J499",
       "J500",
       "J501",
+      "J502",
+      "J503",
+      "J504",
+      "J505",
+      "J506",
+      "J507",
+      "J508",
+      "J509",
+      "J510",
       "J640",
       "J709",
       "J712",
@@ -520,18 +529,18 @@
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J501",
-    "nextJohnsonId": "J502",
+    "completedSequentialThrough": "J510",
+    "nextJohnsonId": "J511",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-11-29",
-      "result": "12 poemas nuevos, 234 versos; PDF Johnson, Preest; ambas versiones J494; estrofas y variantes pendientes.",
-      "newVersesThisRun": 234
+      "result": "9 poemas nuevos, 169 versos; Johnson y Preest; cotejo facsimilar pendiente.",
+      "newVersesThisRun": 169
     },
-    "lastConsecutiveJohnsonId": "J501",
-    "lastPublishedBlock": "J489–J500"
+    "lastConsecutiveJohnsonId": "J510",
+    "lastPublishedBlock": "J502–J510"
   },
-  "lastCompletedMilestone": "J501",
-  "nextAction": "Continuar desde J502.",
+  "lastCompletedMilestone": "J510",
+  "nextAction": "Continuar desde J511.",
   "updatedOn": "2026-11-29"
 }
