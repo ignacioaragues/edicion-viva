@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 445,
-    "publishedVerses": 6069,
+    "publishedPoems": 457,
+    "publishedVerses": 6239,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -446,8 +446,20 @@
       "J432",
       "J433",
       "J434",
+      "J435",
+      "J436",
+      "J437",
+      "J438",
+      "J439",
+      "J440",
       "J441",
+      "J442",
+      "J443",
       "J444",
+      "J445",
+      "J446",
+      "J447",
+      "J448",
       "J449",
       "J465",
       "J501",
@@ -458,18 +470,18 @@
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J434",
-    "nextJohnsonId": "J435",
+    "completedSequentialThrough": "J449",
+    "nextJohnsonId": "J450",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-11-29",
-      "result": "Pasada manual J385–J434: 50 poemas nuevos, 723 versos bilingües, todos con notas, interpretación y comentario atribuido a Preest. J385–J427 cotejados con extracción del PDF Johnson; J428–J434 con dos transcripciones digitales por fallo del acceso al PDF. Estrofas y variantes manuscritas pendientes de comprobación integral. Corpus compactado sin alterar los datos previos.",
-      "newVersesThisRun": 723
+      "result": "12 nuevos, 170 versos; Johnson y Preest; estrofas y variantes pendientes.",
+      "newVersesThisRun": 170
     },
-    "lastConsecutiveJohnsonId": "J434",
-    "lastPublishedBlock": "J385–J434"
+    "lastConsecutiveJohnsonId": "J449",
+    "lastPublishedBlock": "J435–J448 (omite J441, J444)"
   },
-  "lastCompletedMilestone": "J434",
-  "nextAction": "Continuar desde J435. En revisión posterior cotejar J428–J434 con facsímil Johnson.",
+  "lastCompletedMilestone": "J449",
+  "nextAction": "Continuar desde J450.",
   "updatedOn": "2026-11-29"
 }
