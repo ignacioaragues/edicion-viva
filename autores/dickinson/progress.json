@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 545,
-    "publishedVerses": 7574,
+    "publishedPoems": 553,
+    "publishedVerses": 7656,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -551,6 +551,14 @@
       "J537",
       "J538",
       "J539",
+      "J540",
+      "J541",
+      "J542",
+      "J543",
+      "J544",
+      "J545",
+      "J546",
+      "J547",
       "J640",
       "J709",
       "J712",
@@ -558,18 +566,18 @@
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J539",
-    "nextJohnsonId": "J540",
+    "completedSequentialThrough": "J547",
+    "nextJohnsonId": "J548",
     "targetNewVersesPerRun": 200,
     "audit": {
-      "date": "2026-11-29",
-      "result": "29 poemas nuevos, 413 versos; completa bloque J489–J539 (J501 previo). Johnson, Franklin y Preest; cotejo facsimilar pendiente.",
-      "newVersesThisRun": 413
+      "date": "2026-11-30",
+      "result": "8 poemas nuevos, 82 versos; cotejo facsimilar pendiente.",
+      "newVersesThisRun": 82
     },
-    "lastConsecutiveJohnsonId": "J539",
-    "lastPublishedBlock": "J511–J539"
+    "lastConsecutiveJohnsonId": "J547",
+    "lastPublishedBlock": "J540–J547"
   },
-  "lastCompletedMilestone": "J539",
-  "nextAction": "Continuar desde J540.",
-  "updatedOn": "2026-11-29"
+  "lastCompletedMilestone": "J547",
+  "nextAction": "Continuar desde J548.",
+  "updatedOn": "2026-11-30"
 }
