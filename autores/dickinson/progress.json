@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 421,
-    "publishedVerses": 5678,
+    "publishedPoems": 438,
+    "publishedVerses": 5951,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -422,6 +422,23 @@
       "J408",
       "J409",
       "J410",
+      "J411",
+      "J412",
+      "J413",
+      "J414",
+      "J415",
+      "J416",
+      "J417",
+      "J418",
+      "J419",
+      "J420",
+      "J421",
+      "J422",
+      "J423",
+      "J424",
+      "J425",
+      "J426",
+      "J427",
       "J441",
       "J444",
       "J449",
@@ -434,18 +451,18 @@
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J410",
-    "nextJohnsonId": "J411",
+    "completedSequentialThrough": "J427",
+    "nextJohnsonId": "J428",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-11-29",
-      "result": "J398–J410: 13 poemas nuevos, 174 versos bilingües; cotejo de extracción Johnson y Preest; estrofas y variantes pendientes.",
-      "newVersesThisRun": 174
+      "result": "J411–J427: 17 poemas nuevos, 273 versos bilingües; cotejo de extracción Johnson y Preest; estrofas y variantes pendientes.",
+      "newVersesThisRun": 273
     },
-    "lastConsecutiveJohnsonId": "J410",
-    "lastPublishedBlock": "J398–J410"
+    "lastConsecutiveJohnsonId": "J427",
+    "lastPublishedBlock": "J411–J427"
   },
-  "lastCompletedMilestone": "J410",
-  "nextAction": "Continuar desde J411.",
+  "lastCompletedMilestone": "J427",
+  "nextAction": "Continuar desde J428.",
   "updatedOn": "2026-11-29"
 }
