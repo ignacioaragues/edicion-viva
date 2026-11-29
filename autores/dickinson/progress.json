@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 395,
-    "publishedVerses": 5346,
+    "publishedPoems": 408,
+    "publishedVerses": 5504,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -396,6 +396,19 @@
       "J382",
       "J383",
       "J384",
+      "J385",
+      "J386",
+      "J387",
+      "J388",
+      "J389",
+      "J390",
+      "J391",
+      "J392",
+      "J393",
+      "J394",
+      "J395",
+      "J396",
+      "J397",
       "J441",
       "J444",
       "J449",
@@ -408,18 +421,18 @@
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J384",
-    "nextJohnsonId": "J385",
+    "completedSequentialThrough": "J397",
+    "nextJohnsonId": "J398",
     "targetNewVersesPerRun": 200,
     "audit": {
-      "date": "2026-11-26",
-      "result": "J370–J384: 14 new complete poems, excluding pre-existing J376; 216 new bilingual verses; Johnson pp. 176–183, Franklin IDs and brief Preest summaries from his commentary. Repaired malformed J366–J369 object keys; JSON corpus parsed and all 395 IDs and 5346 verse pairs counted. Stanza divisions and manuscript variants pending full verification.",
-      "newVersesThisRun": 216
+      "date": "2026-11-29",
+      "result": "J385–J397: 13 poemas nuevos, 158 versos bilingües; cotejo de extracción Johnson y Preest; estrofas y variantes pendientes. Compactación sin alterar datos previos.",
+      "newVersesThisRun": 158
     },
-    "lastConsecutiveJohnsonId": "J384",
-    "lastPublishedBlock": "J370–J384 (J376 previously published)"
+    "lastConsecutiveJohnsonId": "J397",
+    "lastPublishedBlock": "J385–J397"
   },
-  "lastCompletedMilestone": "J384",
-  "nextAction": "Continuar desde J385; objetivo 200 versos nuevos por pasada.",
-  "updatedOn": "2026-11-26"
+  "lastCompletedMilestone": "J397",
+  "nextAction": "Continuar desde J398.",
+  "updatedOn": "2026-11-29"
 }
