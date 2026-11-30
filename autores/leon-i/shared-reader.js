@@ -47,7 +47,7 @@
   }
   function showWord(form,item,section,anchor){
     hidePopups();
-    const known=Array.isArray(item)&&item.length>=3; chosen=known?{form,lemma:item[0],morphology:item[1],gloss:item[2],reference:document.body.dataset.readingTitle+" · §"+section}:null; item=known?item:[form,"Ficha contextual pendiente","Consulta externa provisional; no se ha verificado el lema."]; $("#save-word").disabled=!known; $("#save-word").textContent=known?"+ Guardar en mi diccionario":"Ficha pendiente · no guardar";
+    if(typeof item==="string"){const parts=item.split(" · ");if(parts.length>=3)item=[parts[0],parts[1],parts.slice(2).join(" · ")];else item=[form,"Ficha contextual de la edición anterior",item];} const known=Array.isArray(item)&&item.length>=3; chosen=known?{form,lemma:item[0],morphology:item[1],gloss:item[2],reference:document.body.dataset.readingTitle+" · §"+section}:null; item=known?item:[form,"Ficha contextual pendiente","Consulta externa provisional; no se ha verificado el lema."]; $("#save-word").disabled=!known; $("#save-word").textContent=known?"+ Guardar en mi diccionario":"Ficha pendiente · no guardar";
     $("#word-form").textContent=form;
     $("#word-lemma").textContent=item[0];
     $("#word-morphology").textContent=item[1];
@@ -64,7 +64,7 @@
   if(!source) return;
   const firstPair=source.querySelector(".pair");
   const oldTitle=source.querySelector("h1");
-  if(oldTitle)oldTitle.remove();
+  if(oldTitle){const actual=oldTitle.textContent.trim(),canonical=document.querySelector(".heading-line h1").textContent.trim().replace(/\.$/,"");const normTitle=x=>x.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();if(normTitle(actual)!==normTitle(canonical)){const p=document.createElement("p");p.className="legacy-title";p.append(...oldTitle.childNodes);intro.prepend(p);}oldTitle.remove();}
   const subtitle=source.querySelector("p");
   if(subtitle&&firstPair&&(subtitle.compareDocumentPosition(firstPair)&Node.DOCUMENT_POSITION_FOLLOWING)){
     $("#leo-subtitle").append(...subtitle.childNodes);subtitle.remove();
@@ -75,7 +75,7 @@
   }
   const oldPager=source.querySelector(".endnote");
   if(oldPager){if(oldPager.querySelector("a")){pager.append(...oldPager.childNodes);oldPager.remove();}else{oldPager.classList.remove("endnote");voice.append(oldPager);}}
-  const oldToggle=source.querySelector("#toggle");if(oldToggle)oldToggle.remove();
+  for(const el of source.querySelectorAll("#toggle,#clear,#mode,#reset,#stats,#lexcard,#gloss,#lex,button[onclick*=hide-es]"))el.remove();
   const pairs=[...source.querySelectorAll(".pair")];
   let chapter=null, lastChapter=null, i=0;
   for(const el of [...source.querySelectorAll("h2,.pair")]){
@@ -84,11 +84,18 @@
     if(!la||!es)continue;
     i++;
     const row=document.createElement("div");row.className="verse";row.id=el.id||"u"+i;
-    const n=el.querySelector(".num")||document.createElement("span");
+    const n=el.querySelector(".num,:scope > small,:scope > span")||document.createElement("span");
     n.className="number";if(!n.textContent.trim())n.textContent=String(i);
     const original=document.createElement("div");original.className="speech";
     la.classList.add("latin");es.classList.add("spanish");
-    renderWords(la.textContent,(()=>{la.replaceChildren();return la})(),n.textContent.trim());
+    la.removeAttribute("title");la.removeAttribute("tabindex");
+    const inline=[...la.querySelectorAll(".word[title]")].map(w=>[w,w.getAttribute("title").split(" · ")]);
+    la.querySelectorAll(".tip").forEach(x=>x.remove());
+    const positions=new Map();
+    for(const [w,v] of inline){const range=document.createRange();range.selectNodeContents(la);range.setEndBefore(w);if(v.length>=3)positions.set(range.toString().length,[v[0],v[1],v.slice(2).join(" · ")]);}
+    const plain=la.textContent;
+    const entries=[...plain.matchAll(/[\p{L}\p{M}]+/gu)].map(m=>positions.get(m.index));
+    la.replaceChildren();renderWords(plain,la,n.textContent.trim(),entries);
     original.append(la);
     row.append(n,original,es);
     for(const extra of [...el.childNodes])if(extra.nodeType===1||extra.textContent.trim())original.append(extra);
@@ -105,6 +112,27 @@
   if(!voice.querySelector("details,section")){const p=document.createElement("p");p.textContent="Las notas contextuales que acompañan los pasajes se conservan en el texto.";voice.append(p);}
   const hide=document.createElement("button");hide.type="button";hide.textContent="Ocultar español";hide.setAttribute("aria-pressed","false");$(".reader-controls").append(hide);
   hide.addEventListener("click",()=>{const r=$(".reader"),state=r.classList.toggle("leo-latin-only");hide.textContent=state?"Mostrar español":"Ocultar español";hide.setAttribute("aria-pressed",String(state));});
+
+
+  // These early pages used independent localStorage keys. Restore their display
+  // without changing or deleting those original records.
+  const sid=Number(document.body.dataset.readingId?.match(/^leo-i-sermo-(\d+)$/)?.[1]);
+  const rows=[...source.querySelectorAll(".verse")],words=rows.flatMap(r=>[...r.querySelectorAll(".token")]);
+  const get=(k,f)=>{try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(f))}catch{return f}};
+  const mark=x=>{if(x)x.classList.add("leo-legacy-mark")};
+  try{
+    if(sid===78){const a=get("leo78-highlights",[]);rows.forEach(r=>{if(a.includes(r.id))mark(r)})}
+    if([80,81,91].includes(sid)){const a=get(sid===91?"leo91-highlights":"leo"+sid+"-marks",[]);words.forEach(w=>{if(a.includes(w.textContent))mark(w)})}
+    if([86,87,88].includes(sid)){const a=get("leo"+sid+"-highlights",[]);for(const v of a){const [x,y]=v.split(":"),id=sid===86?y:x,k=Number(sid===86?x:y);const row=rows.find(r=>r.id===id);if(row)mark(row.querySelector(k===0?".latin":".spanish"))}}
+    if(sid===89){const a=get("leo-sermo-89-highlights",{});rows.forEach((r,i)=>r.querySelectorAll(".token").forEach((w,j)=>{if(a[i+"-"+j])mark(w)}))}
+    if(sid===90){const a=get("leo-sermo-xc-highlights",{});words.forEach((w,i)=>{if(a[i])mark(w)})}
+    if(sid===92){const a=get("leo92-highlights",[]);words.forEach((w,i)=>{if(a.includes(i))mark(w)})}
+    if([93,94].includes(sid)){const a=get("leo-xciii-highlights",{});rows.forEach((r,i)=>{let j=0;const re=sid===93?/(\b[\p{L}]+\b)/u:/(\p{L}+)/u;const tokens=r.querySelectorAll(".token");r.querySelector(".latin").textContent.split(re).forEach((p,k)=>{if(!/^[\p{L}]+$/u.test(p))return;const on=sid===93?a[i+"-"+k]:localStorage.getItem("leo94-"+i+"-"+k);if(on)mark(tokens[j]);j++})})}
+  }catch{}
+  if(source.querySelector(".leo-legacy-mark")){
+    const btn=document.createElement("button");btn.type="button";btn.textContent="Ocultar marcas antiguas";btn.setAttribute("aria-pressed","true");$(".reader-controls").append(btn);
+    btn.addEventListener("click",()=>{const hidden=source.classList.toggle("leo-hide-legacy");btn.textContent=hidden?"Mostrar marcas antiguas":"Ocultar marcas antiguas";btn.setAttribute("aria-pressed",String(!hidden))});
+  }
 
   function idOf(w){return "la|"+norm(w.lemma)+"|"+norm(w.form);}
   function refreshSaved(){

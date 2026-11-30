@@ -18,3 +18,5 @@
 .sidebar.open .sidebar-inner{position:static;height:100%;padding:18px}
 .sidebar.open .sidebar-content{display:flex}.voice-section{padding:22px 20px}}
 #leo-source h2{font:400 20px/1.5 'Libre Baskerville',Georgia,serif;padding:18px 24px;margin:8px 0;border-bottom:1px solid var(--line,#e4e3da)}#leo-intro .meta{background:#f2f0e9;padding:12px 16px;border-left:3px solid #a5ae9f;margin:12px 0}#leo-intro p,#leo-intro small{display:block;margin:8px 0}#leo-voice details{margin:12px 0}#leo-voice summary{cursor:pointer;font-weight:600}#leo-voice p{margin:8px 0}#save-word:disabled{opacity:.5;cursor:not-allowed}.leo-latin-only .verse{grid-template-columns:var(--gutter,52px) minmax(0,1fr)!important}.leo-latin-only .spanish,.leo-latin-only .spanish-heading{display:none}.leo-latin-only .reader-columns-heading{grid-template-columns:var(--gutter,52px) minmax(0,1fr)!important}#leo-pager{display:flex;justify-content:space-between;gap:12px}.sermon-nav a{padding:8px 12px;gap:6px}
+
+.leo-legacy-mark{background:#f3dfa1!important}.leo-hide-legacy .leo-legacy-mark{background:transparent!important}.legacy-title{font-weight:600}#leo-source>.verse{margin:0}
