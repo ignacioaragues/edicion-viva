@@ -37,3 +37,6 @@ Por indicación posterior del usuario, **Epistola XXVIII ad Flavianum** (*Tomus 
 
 ## Lector compartido · requisito obligatorio
 No crear lectores simplificados nuevos. Para páginas con pares HTML, usar `shared-reader-template.html`, `shared-reader.js`, `shared-reader.css` y `shared-navigation.js` mediante `migrate-reader.js`. Mantener texto, notas, fichas, identificadores de lectura y anclas. Las fichas pendientes nunca se guardan como lemas comprobados. El lector original de Aulularia (paneles, diccionario, fuente y diseño) es la referencia. La unificación de páginas históricas se registra separadamente de la traducción.
+
+### Cierre de restauración del lector
+Las 178 entradas publicadas (96 sermones, 82 epístolas) conservan el lector original o se han migrado a la plantilla compartida (156 páginas migradas, 22 conservadas). Se preservaron los textos, notas, identificadores y glosarios. Las marcas antiguas de sistemas locales se muestran mediante compatibilidad sin borrar su almacenamiento; no se importan automáticamente al índice global. No se declara completada la verificación visual o de sesiones reales. Próxima traducción: epistola LXXIX; usar la plantilla compartida obligatoriamente.

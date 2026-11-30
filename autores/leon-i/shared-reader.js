@@ -47,7 +47,7 @@
   }
   function showWord(form,item,section,anchor){
     hidePopups();
-    if(typeof item==="string"){const parts=item.split(" · ");if(parts.length>=3)item=[parts[0],parts[1],parts.slice(2).join(" · ")];else item=[form,"Ficha contextual de la edición anterior",item];} const known=Array.isArray(item)&&item.length>=3; chosen=known?{form,lemma:item[0],morphology:item[1],gloss:item[2],reference:document.body.dataset.readingTitle+" · §"+section}:null; item=known?item:[form,"Ficha contextual pendiente","Consulta externa provisional; no se ha verificado el lema."]; $("#save-word").disabled=!known; $("#save-word").textContent=known?"+ Guardar en mi diccionario":"Ficha pendiente · no guardar";
+    let legacyNote="";if(typeof item==="string"){const parts=item.split(" · ");if(parts.length>=3)item=[parts[0],parts[1],parts.slice(2).join(" · ")];else{legacyNote=item;item=null;}} const known=Array.isArray(item)&&item.length>=3; chosen=known?{form,lemma:item[0],morphology:item[1],gloss:item[2],reference:document.body.dataset.readingTitle+" · §"+section}:null; item=known?item:[form,"Ficha contextual pendiente",legacyNote||"Consulta externa provisional; no se ha verificado el lema."]; $("#save-word").disabled=!known; $("#save-word").textContent=known?"+ Guardar en mi diccionario":"Ficha pendiente · no guardar";
     $("#word-form").textContent=form;
     $("#word-lemma").textContent=item[0];
     $("#word-morphology").textContent=item[1];
