@@ -3111,11 +3111,31 @@
       "morphology_complete": false,
       "source_collation_complete": false,
       "editorial_caveat": "Traducción completa del fragmento latino conservado, no de la carta perdida. Griego paralelo pendiente."
+    },
+    {
+      "group": "epistolae",
+      "number": 52,
+      "section": "Theodoriti episcopi Cyri ad S. Leonem papam",
+      "sender": "Teodoreto de Ciro",
+      "recipient": "León",
+      "date": "449, después de Éfeso",
+      "authenticity": "Carta de Teodoreto, no de León",
+      "direction": "incoming",
+      "paragraphs": 21,
+      "translation": "complete first-pass original Spanish of Latin version",
+      "complete_work": true,
+      "reader_published": true,
+      "reader_path": "autores/leon-i/epistolae/epistola-lii/index.html",
+      "voice_notes": 5,
+      "lexical_coverage": "16 selected contextual forms",
+      "morphology_complete": false,
+      "source_collation_complete": false,
+      "editorial_caveat": "Se traduce la versión latina de la edición, no directamente el original griego. Se preservan las lecturas digitales de sintaxis irregular del capítulo II (sit; eamdem opera); su sentido se interpreta provisionalmente. Original griego y cotejo impreso pendientes."
     }
   ],
-  "next": "Epistola LII remaining, then LIV–LVIII",
+  "next": "Epistola LIV; next batch LIV–LVIII",
   "priority": "All requested exceptional first-pass translations through Sermo LXXXIV published; resume ordinary sequence at Sermo XII. Critical and morphology reviews remain pending.",
-  "last_edit": "2026-11-30: Epistolae XLIX–LI and LIII",
+  "last_edit": "2026-11-30: Epistolae XLIX–LIII complete first pass",
   "do_not_confuse": "This is the historical Leo I corpus, not Corneille's Attila or the user's original play.",
   "in_progress_work": null,
   "priority_queue": [
