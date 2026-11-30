@@ -33,3 +33,7 @@ Antes de continuar la secuencia ordinaria, editar **Sermo LXXXII (82)**, **Epist
 
 ## Prioridad siguiente (18 noviembre 2026)
 Por indicación posterior del usuario, **Epistola XXVIII ad Flavianum** (*Tomus ad Flavianum*) es la prioridad actual tras el Sermón X completo, antes de Sermo XI. La **primera traducción bilingüe de los capítulos I–VI** está publicada en `epistolae/epistola-xxviii/` (45 unidades). Quedan pendientes la morfología contextual exhaustiva y el cotejo crítico impreso: no declararlos concluidos. **Siguiente obra para traducir: Sermo XI, caput I**. Saltar Epistola XXVIII cuando corresponda en la secuencia ordinaria, sin perjuicio de revisión crítica.
+
+
+## Lector compartido · requisito obligatorio
+No crear lectores simplificados nuevos. Para páginas con pares HTML, usar `shared-reader-template.html`, `shared-reader.js`, `shared-reader.css` y `shared-navigation.js` mediante `migrate-reader.js`. Mantener texto, notas, fichas, identificadores de lectura y anclas. Las fichas pendientes nunca se guardan como lemas comprobados. El lector original de Aulularia (paneles, diccionario, fuente y diseño) es la referencia. La unificación de páginas históricas se registra separadamente de la traducción.
