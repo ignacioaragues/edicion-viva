@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 720,
-    "publishedVerses": 10026,
+    "publishedPoems": 742,
+    "publishedVerses": 10307,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -729,22 +729,44 @@
       "J715",
       "J716",
       "J717",
+      "J718",
+      "J719",
+      "J720",
+      "J721",
+      "J722",
+      "J723",
+      "J724",
+      "J725",
+      "J726",
+      "J727",
+      "J728",
+      "J729",
+      "J730",
+      "J731",
+      "J732",
+      "J733",
+      "J734",
+      "J735",
+      "J736",
+      "J737",
+      "J738",
+      "J739",
       "J986",
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J717",
-    "nextJohnsonId": "J718",
+    "completedSequentialThrough": "J739",
+    "nextJohnsonId": "J740",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-11-30",
-      "result": "26 poemas nuevos, 314 versos; J709 y J712 ya publicados; Johnson pp. 340–352; cotejo facsimilar pendiente.",
-      "newVersesThisRun": 314
+      "result": "Bloque J690–J739 cubierto: J709 y J712 ya publicados; 48 poemas nuevos, 595 versos; Johnson pp. 340–362; Preest consultado, F737 corregido frente a errata de transcripción; cotejo facsimilar y estrófico pendiente.",
+      "newVersesThisRun": 595
     },
-    "lastConsecutiveJohnsonId": "J717",
-    "lastPublishedBlock": "J690–J717"
+    "lastConsecutiveJohnsonId": "J739",
+    "lastPublishedBlock": "J690–J739"
   },
-  "lastCompletedMilestone": "J717",
-  "nextAction": "Continuar desde J718.",
+  "lastCompletedMilestone": "J739",
+  "nextAction": "Continuar desde J740.",
   "updatedOn": "2026-11-30"
 }
