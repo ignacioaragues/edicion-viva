@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 655,
-    "publishedVerses": 9273,
+    "publishedPoems": 667,
+    "publishedVerses": 9425,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -662,24 +662,36 @@
       "J648",
       "J649",
       "J650",
+      "J651",
+      "J652",
+      "J653",
+      "J654",
+      "J655",
+      "J656",
+      "J657",
+      "J658",
+      "J659",
+      "J660",
+      "J661",
+      "J662",
       "J709",
       "J712",
       "J986",
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J650",
-    "nextJohnsonId": "J651",
+    "completedSequentialThrough": "J662",
+    "nextJohnsonId": "J663",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-11-30",
-      "result": "10 poemas nuevos, 161 versos; Johnson pp. 318–324; Franklin y comentario cotejados con Preest. Cotejo facsimilar pendiente.",
-      "newVersesThisRun": 161
+      "result": "22 poemas nuevos, 313 versos; Johnson pp. 318–329; Franklin y comentario cotejados con Preest. Cotejo facsimilar pendiente.",
+      "newVersesThisRun": 313
     },
-    "lastConsecutiveJohnsonId": "J650",
-    "lastPublishedBlock": "J641–J650"
+    "lastConsecutiveJohnsonId": "J662",
+    "lastPublishedBlock": "J641–J662"
   },
-  "lastCompletedMilestone": "J650",
-  "nextAction": "Continuar desde J651.",
+  "lastCompletedMilestone": "J662",
+  "nextAction": "Continuar desde J663.",
   "updatedOn": "2026-11-30"
 }
