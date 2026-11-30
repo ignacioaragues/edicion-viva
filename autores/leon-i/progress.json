@@ -2811,11 +2811,31 @@
       "morphology_complete": false,
       "source_collation_complete": false,
       "editorial_caveat": "Se conservan pictatis y praece sit, interpretadas como pietatis y praecessit; cotejo impreso pendiente."
+    },
+    {
+      "group": "epistolae",
+      "number": 35,
+      "section": "Ad Julianum episcopum Coensem",
+      "sender": "León",
+      "recipient": "Julián de Cos",
+      "date": "13 de junio de 449 (fecha transmitida)",
+      "authenticity": "Carta de León, PL 54",
+      "direction": "outgoing",
+      "paragraphs": 15,
+      "translation": "complete first-pass original Spanish of Latin text",
+      "complete_work": true,
+      "reader_published": true,
+      "reader_path": "autores/leon-i/epistolae/epistola-xxxv/index.html",
+      "voice_notes": 4,
+      "lexical_coverage": "17 selected contextual forms",
+      "morphology_complete": false,
+      "source_collation_complete": false,
+      "editorial_caveat": "Los corchetes señalan pasajes ausentes de la versión griega según los Ballerini, no interpolaciones demostradas. Se conserva el corchete final sin apertura visible después de voluntatum en la transcripción digital, pendiente de cotejo impreso. La versión griega íntegra y el aparato editorial quedan para la revisión."
     }
   ],
-  "next": "Epistola XXXV (remaining in batch), then XXXIX–XLIII",
+  "next": "Epistola XXXIX; next batch XXXIX–XLIII",
   "priority": "All requested exceptional first-pass translations through Sermo LXXXIV published; resume ordinary sequence at Sermo XII. Critical and morphology reviews remain pending.",
-  "last_edit": "2026-11-30: Epistolae XXXIV, XXXVI–XXXVIII first-pass translations",
+  "last_edit": "2026-11-30: Epistolae XXXIV–XXXVIII complete in first-pass translation",
   "do_not_confuse": "This is the historical Leo I corpus, not Corneille's Attila or the user's original play.",
   "in_progress_work": null,
   "priority_queue": [
