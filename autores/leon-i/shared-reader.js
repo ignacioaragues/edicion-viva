@@ -69,12 +69,12 @@
   if(subtitle&&firstPair&&(subtitle.compareDocumentPosition(firstPair)&Node.DOCUMENT_POSITION_FOLLOWING)){
     $("#leo-subtitle").append(...subtitle.childNodes);subtitle.remove();
   }
-  for(const detail of [...source.querySelectorAll("details")]){
+  for(const detail of [...source.querySelectorAll("details,section.voice-section")]){
     if(detail.closest(".pair"))continue;
     voice.append(detail);
   }
   const oldPager=source.querySelector(".endnote");
-  if(oldPager){pager.append(...oldPager.childNodes);oldPager.remove();}
+  if(oldPager){if(oldPager.querySelector("a")){pager.append(...oldPager.childNodes);oldPager.remove();}else{oldPager.classList.remove("endnote");voice.append(oldPager);}}
   const oldToggle=source.querySelector("#toggle");if(oldToggle)oldToggle.remove();
   const pairs=[...source.querySelectorAll(".pair")];
   let chapter=null, lastChapter=null, i=0;
@@ -102,7 +102,7 @@
     if(child.matches(".verse,h2")||child.querySelector(".verse"))continue;
     if(child.matches("small,p,.meta")&&pairs.length&&!(child.querySelector('a[href="../../index.html"]'))){intro.append(child);}
   }
-  if(!voice.querySelector("details")){const p=document.createElement("p");p.textContent="Las notas contextuales que acompañan los pasajes se conservan en el texto.";voice.append(p);}
+  if(!voice.querySelector("details,section")){const p=document.createElement("p");p.textContent="Las notas contextuales que acompañan los pasajes se conservan en el texto.";voice.append(p);}
   const hide=document.createElement("button");hide.type="button";hide.textContent="Ocultar español";hide.setAttribute("aria-pressed","false");$(".reader-controls").append(hide);
   hide.addEventListener("click",()=>{const r=$(".reader"),state=r.classList.toggle("leo-latin-only");hide.textContent=state?"Mostrar español":"Ocultar español";hide.setAttribute("aria-pressed",String(state));});
 
