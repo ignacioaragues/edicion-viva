@@ -2911,11 +2911,31 @@
       "morphology_complete": false,
       "source_collation_complete": false,
       "editorial_caveat": "Print collation pending."
+    },
+    {
+      "group": "epistolae",
+      "number": 43,
+      "section": "Ad Theodosium Augustum",
+      "sender": "León",
+      "recipient": "Teodosio II",
+      "date": "449-10-13 (fecha transmitida)",
+      "authenticity": "Carta defendida como auténtica por Ballerini–Migne; original latino perdido según su hipótesis",
+      "direction": "outgoing",
+      "paragraphs": 19,
+      "translation": "complete first-pass Spanish of both printed Latin versions, lacuna retained",
+      "complete_work": true,
+      "reader_published": true,
+      "reader_path": "autores/leon-i/epistolae/epistola-xliii/index.html",
+      "voice_notes": 4,
+      "lexical_coverage": "15 selected contextual forms",
+      "morphology_complete": false,
+      "source_collation_complete": false,
+      "editorial_caveat": "El original latino no se conserva según la hipótesis editorial de Ballerini–Migne. Se traducen las dos formas latinas impresas, no se reconstruye la laguna. La versión griega y el aparato de los editores permanecen accesibles en la fuente. Se conserva la errata omnesaue, interpretada como omnesque; el singular y el plural de los enviados se mantienen según cada testimonio."
     }
   ],
-  "next": "Epistola XLIII (remaining in batch), then XLIV–XLVIII",
+  "next": "Epistola XLIV; next batch XLIV–XLVIII",
   "priority": "All requested exceptional first-pass translations through Sermo LXXXIV published; resume ordinary sequence at Sermo XII. Critical and morphology reviews remain pending.",
-  "last_edit": "2026-11-30: Epistolae XXXIX–XLII",
+  "last_edit": "2026-11-30: Epistolae XXXIX–XLIII complete first pass",
   "do_not_confuse": "This is the historical Leo I corpus, not Corneille's Attila or the user's original play.",
   "in_progress_work": null,
   "priority_queue": [
