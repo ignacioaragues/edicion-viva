@@ -3311,11 +3311,31 @@
       "morphology_complete": false,
       "source_collation_complete": false,
       "editorial_caveat": "Se traduce la versión latina conservada; griego paralelo pendiente."
+    },
+    {
+      "group": "epistolae",
+      "number": 59,
+      "section": "Ad clerum et plebem Constantinopolitanae urbis",
+      "sender": "León",
+      "recipient": "Clero, notables y pueblo de Constantinopla",
+      "date": "450, sin fecha explícita",
+      "authenticity": "Carta de León, PL 54",
+      "direction": "outgoing",
+      "paragraphs": 24,
+      "translation": "complete first-pass original Spanish of Latin text",
+      "complete_work": true,
+      "reader_published": true,
+      "reader_path": "autores/leon-i/epistolae/epistola-lix/index.html",
+      "voice_notes": 5,
+      "lexical_coverage": "20 selected contextual forms",
+      "morphology_complete": false,
+      "source_collation_complete": false,
+      "editorial_caveat": "La fuente digital presenta turmam servi (III), interpretado provisionalmente como formam servi por el contexto de Flp 2,7; en IV la referencia I Cor. XV, 2 se conserva en latín y se corrige en castellano a 15,21–22. En la cita de Ef 1,23 se conserva adimpletur, de lectura problemática. No hay fecha en el texto latino de esta edición. Se omiten los números de columna."
     }
   ],
-  "next": "Epistola LIX remaining in batch, then LXIV–LXVIII",
+  "next": "Epistola LXIV; next batch LXIV–LXVIII",
   "priority": "All requested exceptional first-pass translations through Sermo LXXXIV published; resume ordinary sequence at Sermo XII. Critical and morphology reviews remain pending.",
-  "last_edit": "2026-11-30: Epistolae LX–LXIII first-pass translations",
+  "last_edit": "2026-11-30: Epistolae LIX–LXIII complete first pass",
   "do_not_confuse": "This is the historical Leo I corpus, not Corneille's Attila or the user's original play.",
   "in_progress_work": null,
   "priority_queue": [
