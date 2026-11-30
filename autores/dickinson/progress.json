@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 621,
-    "publishedVerses": 8723,
+    "publishedPoems": 624,
+    "publishedVerses": 8774,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -627,6 +627,9 @@
       "J613",
       "J614",
       "J615",
+      "J616",
+      "J617",
+      "J618",
       "J640",
       "J709",
       "J712",
@@ -634,18 +637,18 @@
       "J1129",
       "J1212"
     ],
-    "completedSequentialThrough": "J615",
-    "nextJohnsonId": "J616",
+    "completedSequentialThrough": "J618",
+    "nextJohnsonId": "J619",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-11-30",
-      "result": "5 poemas nuevos, 72 versos; cotejo facsimilar pendiente.",
-      "newVersesThisRun": 72
+      "result": "3 poemas nuevos, 51 versos; cotejo facsimilar pendiente.",
+      "newVersesThisRun": 51
     },
-    "lastConsecutiveJohnsonId": "J615",
-    "lastPublishedBlock": "J611–J615"
+    "lastConsecutiveJohnsonId": "J618",
+    "lastPublishedBlock": "J616–J618"
   },
-  "lastCompletedMilestone": "J615",
-  "nextAction": "Continuar desde J616.",
+  "lastCompletedMilestone": "J618",
+  "nextAction": "Continuar desde J619.",
   "updatedOn": "2026-11-30"
 }
