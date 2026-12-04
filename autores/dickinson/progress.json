@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 1251,
-    "publishedVerses": 15113,
+    "publishedPoems": 1258,
+    "publishedVerses": 15187,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -1262,28 +1262,48 @@
       "J1253",
       "J1254",
       "J1255",
-      "J1256"
+      "J1256",
+      "J1258",
+      "J1263",
+      "J1267",
+      "J1269",
+      "J1270",
+      "J1275",
+      "J1276"
     ],
     "completedSequentialThrough": "J1239",
-    "nextJohnsonId": "J1257",
+    "nextJohnsonId": "J1277",
     "targetNewVersesPerRun": 200,
     "audit": {
-      "date": "2026-12-04",
-      "result": "12 poemas y 85 versos nuevos; traducciones y notas propias sobre versiones impresas de dominio público. J1240–J1242 y J1250–J1251 quedan pendientes de verificar para republicación; el tramo estrictamente consecutivo sigue en J1239.",
-      "newVersesThisRun": 85
+      "date": "2026-12-05",
+      "result": "7 poemas y 74 versos nuevos; versiones históricas identificadas y traducción y notas propias. Los huecos hasta J1276 quedan registrados y se conserva el último consecutivo.",
+      "newVersesThisRun": 74
     },
     "lastConsecutiveJohnsonId": "J1239",
-    "lastPublishedBlock": "J1243–J1249 y J1252–J1256",
+    "lastPublishedBlock": "J1258, J1263, J1267, J1269, J1270, J1275, J1276",
     "firstUnpublishedJohnsonId": "J1240",
     "deferredJohnsonIds": [
       "J1240",
       "J1241",
       "J1242",
       "J1250",
-      "J1251"
+      "J1251",
+      "J1257",
+      "J1259",
+      "J1260",
+      "J1261",
+      "J1262",
+      "J1264",
+      "J1265",
+      "J1266",
+      "J1268",
+      "J1271",
+      "J1272",
+      "J1273",
+      "J1274"
     ]
   },
   "lastCompletedMilestone": "J1239",
-  "nextAction": "Continuar desde J1257 con fuentes de dominio público y retomar los cinco poemas diferidos cuando se verifique un texto republicable.",
-  "updatedOn": "2026-12-04"
+  "nextAction": "Continuar desde J1277 hasta J1306 y recuperar los poemas diferidos, entre ellos J1257, con fuentes históricas verificadas.",
+  "updatedOn": "2026-12-05"
 }
