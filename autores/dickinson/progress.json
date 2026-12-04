@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 1239,
-    "publishedVerses": 15028,
+    "publishedPoems": 1251,
+    "publishedVerses": 15113,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -1250,20 +1250,40 @@
       "J1236",
       "J1237",
       "J1238",
-      "J1239"
+      "J1239",
+      "J1243",
+      "J1244",
+      "J1245",
+      "J1246",
+      "J1247",
+      "J1248",
+      "J1249",
+      "J1252",
+      "J1253",
+      "J1254",
+      "J1255",
+      "J1256"
     ],
     "completedSequentialThrough": "J1239",
-    "nextJohnsonId": "J1240",
+    "nextJohnsonId": "J1257",
     "targetNewVersesPerRun": 200,
     "audit": {
-      "date": "2026-11-30",
-      "result": "49 poemas nuevos, 453 versos contando las dos versiones de J1213; J1212 conservado. Johnson pp. 527–545; referencias y correspondencias Franklin verificadas en Preest; notas propias y referencias breves. Cotejo facsimilar y estrófico pendiente.",
-      "newVersesThisRun": 453
+      "date": "2026-12-04",
+      "result": "12 poemas y 85 versos nuevos; traducciones y notas propias sobre versiones impresas de dominio público. J1240–J1242 y J1250–J1251 quedan pendientes de verificar para republicación; el tramo estrictamente consecutivo sigue en J1239.",
+      "newVersesThisRun": 85
     },
     "lastConsecutiveJohnsonId": "J1239",
-    "lastPublishedBlock": "J1190–J1239"
+    "lastPublishedBlock": "J1243–J1249 y J1252–J1256",
+    "firstUnpublishedJohnsonId": "J1240",
+    "deferredJohnsonIds": [
+      "J1240",
+      "J1241",
+      "J1242",
+      "J1250",
+      "J1251"
+    ]
   },
   "lastCompletedMilestone": "J1239",
-  "nextAction": "Continuar desde J1240.",
-  "updatedOn": "2026-11-30"
+  "nextAction": "Continuar desde J1257 con fuentes de dominio público y retomar los cinco poemas diferidos cuando se verifique un texto republicable.",
+  "updatedOn": "2026-12-04"
 }
