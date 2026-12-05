@@ -1276,18 +1276,19 @@
       "J1275",
       "J1276"
     ],
-    "completedSequentialThrough": "J1239",
-    "nextJohnsonId": "J1240",
+    "completedSequentialThrough": "J1276",
+    "nextJohnsonId": "J1277",
     "targetNewVersesPerRun": 200,
     "audit": {
       "date": "2026-12-05",
-      "result": "Recuperados 5 poemas diferidos (50 versos) de impresos anteriores a 1931. Restan 13 huecos; no avanzar a nuevos bloques antes de resolverlos.",
-      "newVersesThisRun": 50
+      "result": "13 poemas diferidos, 133 versos, completados en la biblioteca privada. No se incluyen sus textos en GitHub. El corpus combinado es consecutivo hasta J1276.",
+      "newVersesThisRun": 133
     },
-    "lastConsecutiveJohnsonId": "J1239",
+    "lastConsecutiveJohnsonId": "J1276",
     "lastPublishedBlock": "J1262, J1264, J1265, J1272, J1274",
     "firstUnpublishedJohnsonId": "J1240",
-    "deferredJohnsonIds": [
+    "deferredJohnsonIds": [],
+    "privateCompletedJohnsonIds": [
       "J1240",
       "J1241",
       "J1242",
@@ -1301,9 +1302,13 @@
       "J1268",
       "J1271",
       "J1273"
-    ]
+    ],
+    "privatePoems": 13,
+    "privateVerses": 133,
+    "totalCompletedPoems": 1276,
+    "totalCompletedVerses": 15370
   },
-  "lastCompletedMilestone": "J1239",
-  "nextAction": "Priorizar los poemas diferidos: J1240, J1241, J1242, J1250, J1251, J1257, J1259, J1260, J1261, J1266, J1268, J1271, J1273. No avanzar a J1277 hasta resolver los huecos o acordar otro tratamiento editorial.",
+  "lastCompletedMilestone": "J1276",
+  "nextAction": "Continuar desde J1277. Para cualquier texto con derechos de republicación pública no verificados, guardar traducción y original aportado por el lector exclusivamente en edition_private_poems (Supabase, RLS por usuario); mantener separados los contadores públicos y privados y verificar acceso. No saltar poemas por esa incidencia.",
   "updatedOn": "2026-12-05"
 }

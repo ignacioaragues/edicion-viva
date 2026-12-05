@@ -127,7 +127,7 @@
     mount.classList.add('poem-view');
     mount.id = poem.id;
     const header = make('div', 'poem-heading');
-    const label = make('div', 'poem-label', poem.id + ' · ' + poem.franklin + ' · ' + poem.approx);
+    const label = make('div', 'poem-label', [poem.id, poem.franklin, poem.approx, poem.private ? 'Biblioteca personal' : ''].filter(Boolean).join(' · '));
     const h3 = make('h3', '', poem.incipit);
     const shared = make('p', 'poem-subtitle', 'Inglés original · traducción propia al español');
     header.append(label, h3, shared);
