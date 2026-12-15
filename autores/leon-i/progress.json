@@ -3651,11 +3651,31 @@
       "morphology_complete": false,
       "source_collation_complete": false,
       "editorial_caveat": "Cotejo impreso y morfología exhaustiva pendientes. Alternancia de singular y plural honorífico uniformada con tratamiento de vos en español."
+    },
+    {
+      "group": "epistolae",
+      "number": 80,
+      "section": "Ad Anatolium episcopum Constantinopolitanum · capita I–IV",
+      "sender": "León",
+      "recipient": "Anatolio de Constantinopla",
+      "date": "13 de abril de 451",
+      "authenticity": "Carta de León, PL 54, cols. 1038–1041",
+      "direction": "outgoing",
+      "paragraphs": 12,
+      "translation": "complete first-pass original Spanish of Latin text",
+      "complete_work": true,
+      "reader_published": true,
+      "reader_path": "autores/leon-i/epistolae/epistola-lxxx/index.html",
+      "voice_notes": 5,
+      "lexical_coverage": "24 selected contextual forms",
+      "morphology_complete": false,
+      "source_collation_complete": false,
+      "editorial_caveat": "Rúbrica y sinopsis editoriales excluidas del cuerpo epistolar; referencias bíblicas conservadas. Cotejo impreso y morfología exhaustiva pendientes."
     }
   ],
-  "next": "Epistola LXXX; continue batch LXXX–LXXXIII",
+  "next": "Epistola LXXXI; continue batch LXXXI–LXXXIII",
   "priority": "All requested exceptional first-pass translations through Sermo LXXXIV published; resume ordinary sequence at Sermo XII. Critical and morphology reviews remain pending.",
-  "last_edit": "2026-12-14: Epistola LXXIX first-pass translation",
+  "last_edit": "2026-12-15: Epistola LXXX first-pass translation",
   "do_not_confuse": "This is the historical Leo I corpus, not Corneille's Attila or the user's original play.",
   "in_progress_work": null,
   "priority_queue": [
