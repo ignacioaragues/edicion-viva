@@ -3671,11 +3671,31 @@
       "morphology_complete": false,
       "source_collation_complete": false,
       "editorial_caveat": "Rúbrica y sinopsis editoriales excluidas del cuerpo epistolar; referencias bíblicas conservadas. Cotejo impreso y morfología exhaustiva pendientes."
+    },
+    {
+      "group": "epistolae",
+      "number": 81,
+      "section": "Ad Julianum episcopum",
+      "sender": "León",
+      "recipient": "Juliano, obispo",
+      "date": "13 de abril de 451",
+      "authenticity": "Carta de León, PL 54, cols. 1042–1043",
+      "direction": "outgoing",
+      "paragraphs": 6,
+      "translation": "complete first-pass original Spanish of Latin text",
+      "complete_work": true,
+      "reader_published": true,
+      "reader_path": "autores/leon-i/epistolae/epistola-lxxxi/index.html",
+      "voice_notes": 3,
+      "lexical_coverage": "20 selected contextual forms",
+      "morphology_complete": false,
+      "source_collation_complete": false,
+      "editorial_caveat": "Rúbrica y sinopsis editoriales excluidas; texto comparado con transcripción Migne de Wikisource; cotejo impreso y morfología exhaustiva pendientes."
     }
   ],
-  "next": "Epistola LXXXI; continue batch LXXXI–LXXXIII",
+  "next": "Epistola LXXXII; continue batch LXXXII–LXXXIII",
   "priority": "All requested exceptional first-pass translations through Sermo LXXXIV published; resume ordinary sequence at Sermo XII. Critical and morphology reviews remain pending.",
-  "last_edit": "2026-12-15: Epistola LXXX first-pass translation",
+  "last_edit": "2026-12-15: Epistola LXXXI first-pass translation",
   "do_not_confuse": "This is the historical Leo I corpus, not Corneille's Attila or the user's original play.",
   "in_progress_work": null,
   "priority_queue": [
