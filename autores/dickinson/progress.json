@@ -9,8 +9,8 @@
   "corpus": {
     "numbering": "Thomas H. Johnson",
     "targetPoems": 1775,
-    "publishedPoems": 1263,
-    "publishedVerses": 15237,
+    "publishedPoems": 1271,
+    "publishedVerses": 15285,
     "alreadyPublishedJohnsonIds": [
       "J1",
       "J2",
@@ -1274,18 +1274,26 @@
       "J1272",
       "J1274",
       "J1275",
-      "J1276"
+      "J1276",
+      "J1477",
+      "J1478",
+      "J1479",
+      "J1485",
+      "J1487",
+      "J1488",
+      "J1492",
+      "J1493"
     ],
-    "completedSequentialThrough": "J1476",
-    "nextJohnsonId": "J1477",
+    "completedSequentialThrough": "J1479",
+    "nextJohnsonId": "J1480",
     "targetNewVersesPerRun": 200,
     "audit": {
-      "date": "2026-12-15",
-      "result": "Importada tanda anterior J1377–J1426 (425 versos) y completada tanda J1427–J1476 (400 versos). Verificados 213 poemas privados, pares EN/ES y acceso del titular. Sin saltos. Pendientes cotejo Franklin y revisión filológica.",
-      "newVersesThisRun": 400
+      "date": "2026-12-27",
+      "result": "Añadidos ocho poemas y 48 versos bilingües a poems.js, cotejados con Johnson, con base histórica de dominio público y comentario separado de Preest. Los 213 poemas privados hasta J1476 se conservan según el checkpoint del 15-12; no se pudieron revalidar por error PostgreSQL 28P01. J1480 y siguientes aún no cubiertos quedan pendientes; las entradas públicas no se repetirán.",
+      "newVersesThisRun": 48
     },
-    "lastConsecutiveJohnsonId": "J1476",
-    "lastPublishedBlock": "J1427–J1476 (biblioteca privada)",
+    "lastConsecutiveJohnsonId": "J1479",
+    "lastPublishedBlock": "J1477–J1493 (ocho poemas públicos: J1477–J1479, J1485, J1487–J1488, J1492–J1493)",
     "firstUnpublishedJohnsonId": "J1240",
     "deferredJohnsonIds": [],
     "privateCompletedJohnsonIds": [
@@ -1505,10 +1513,10 @@
     ],
     "privatePoems": 213,
     "privateVerses": 1824,
-    "totalCompletedPoems": 1476,
-    "totalCompletedVerses": 17061
+    "totalCompletedPoems": 1484,
+    "totalCompletedVerses": 17109
   },
-  "lastCompletedMilestone": "J1476",
-  "nextAction": "Continuar J1477–J1526. Guardar los textos sin derechos de republicación pública verificados exclusivamente en la biblioteca privada de Supabase (edition_private_poems, RLS por usuario); mantener contadores separados y no saltar poemas.",
-  "updatedOn": "2026-12-15"
+  "lastCompletedMilestone": "J1479",
+  "nextAction": "Retomar J1480 (y otros huecos después de J1479), desde el checkpoint real y la biblioteca privada de Supabase; no duplicar los ocho nuevos poemas públicos. Mantener la distinción entre versiones históricas públicas y textos privados. Revalidar la biblioteca privada cuando vuelva la conexión.",
+  "updatedOn": "2026-12-27"
 }
