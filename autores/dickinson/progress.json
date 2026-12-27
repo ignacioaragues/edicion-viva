@@ -1514,9 +1514,19 @@
     "privatePoems": 213,
     "privateVerses": 1824,
     "totalCompletedPoems": 1484,
-    "totalCompletedVerses": 17109
+    "totalCompletedVerses": 17109,
+    "pendingPrivateDraft": {
+      "date": "2026-12-27",
+      "filename": "dickinson_J1480-J1505_privado_pendiente.json",
+      "poems": 21,
+      "verses": 162,
+      "firstJohnsonId": "J1480",
+      "lastJohnsonId": "J1505",
+      "status": "prepared_not_imported",
+      "remaining": "Revalidar los IDs en la cuenta privada de Supabase, cotejar visualmente las páginas Johnson en el PDF personal (extracción OCR ya utilizada), revisar y guardar solo los poemas aún ausentes. El borrador está en la biblioteca del titular, no en el repositorio público. No sumar al progreso hasta que la importación se verifique."
+    }
   },
   "lastCompletedMilestone": "J1479",
-  "nextAction": "Retomar J1480 (y otros huecos después de J1479), desde el checkpoint real y la biblioteca privada de Supabase; no duplicar los ocho nuevos poemas públicos. Mantener la distinción entre versiones históricas públicas y textos privados. Revalidar la biblioteca privada cuando vuelva la conexión.",
+  "nextAction": "Buscar en la biblioteca personal el archivo dickinson_J1480-J1505_privado_pendiente.json. Revalidar el estado real de Supabase, terminar el cotejo visual e importar únicamente las entradas faltantes, empezando por J1480. Si Supabase sigue inaccesible, mantener este borrador privado sin contar sus versos como publicados; no duplicar el trabajo ni los ocho textos públicos.",
   "updatedOn": "2026-12-27"
 }
